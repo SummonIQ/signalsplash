@@ -1,0 +1,172 @@
+[
+  {
+    "date": "2026-05-25",
+    "entries": [
+      {
+        "title": "SignalSplash MCP server for AI agents",
+        "description": "Connect Claude, Cursor, and other MCP-capable agents directly to your analytics. Use the hosted endpoint at signalsplash.com/api/mcp or run the standalone @signalsplash/mcp package locally — authenticated with your API key, with tools for overview stats, top pages, sources, funnels, sessions, and web vitals.",
+        "size": "major"
+      },
+      {
+        "title": "More read API endpoints",
+        "description": "The read API now covers overview metrics, traffic sources, funnel conversion, clickstream events, activity heatmaps, and Core Web Vitals so you can pull any dashboard view into your own backend or BI tool.",
+        "size": "major"
+      },
+      {
+        "title": "Project and user preferences sync across devices",
+        "description": "Per-project defaults (timeframe, environment, sidebar visibility) and user-level preferences (theme, density) now persist server-side and follow you between browsers and teammates instead of getting stuck in localStorage.",
+        "size": "major"
+      },
+      {
+        "title": "Rebuilt project switcher with recents",
+        "description": "The app selector dropdown is now keyboard-navigable, height-constrained, and surfaces your most recently visited projects at the top so jumping between sites takes one click.",
+        "size": "minor"
+      },
+      {
+        "title": "Refined marketing hero",
+        "description": "The signalsplash.com landing page now leads with an animated dot-wave hero and tightened nav layout to better reflect what the product feels like.",
+        "size": "minor"
+      }
+    ]
+  },
+  {
+    "date": "2026-05-21",
+    "entries": [
+      {
+        "title": "Fully flexible overview tiling",
+        "description": "Every overview widget can now resize to any column width and snap into place against a magnetic dot grid that appears while you drag or resize. Layouts persist per project, so you can build a dense dashboard that fits your screen instead of working around fixed card sizes.",
+        "size": "major"
+      },
+      {
+        "title": "Per-card flip settings, AI summaries, realtime feed, and annotations",
+        "description": "Hover any overview card for a gear icon that opens a 3D flip-to-back panel for hue, chart type, and timeframe. A new AI summary widget compares the current vs previous period across one or all projects, a realtime feed streams live events, and you can drop annotation notes onto the traffic and trend charts to mark releases or incidents.",
+        "size": "major"
+      },
+      {
+        "title": "Sharper Top Pages favicons",
+        "description": "Top Pages now pulls favicons directly from each host (bypassing Google's stale cache) with larger, top-aligned icons and tighter country-flag alignment.",
+        "size": "minor"
+      },
+      {
+        "title": "Shorter timeframes render correctly",
+        "description": "15m, 1h, today, and 24h views now bucket data by hour or minute so charts populate instead of rendering empty. Hourly bars, funnel slices, and treemap colors have all been tuned for readability.",
+        "size": "minor"
+      },
+      {
+        "title": "Help and Changelog consolidated in the sidebar",
+        "description": "The Changelog link now lives inside a single Help nav group at the bottom of the sidebar, removing the duplicate entry from the dashboard header.",
+        "size": "minor"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-30",
+    "entries": [
+      {
+        "title": "Acquisition Sources report",
+        "description": "A new Sources page breaks down how visitors arrive — referrer host, raw referrer URL, UTM campaign, medium, and source — with conversion and engagement metrics alongside each channel.",
+        "size": "major"
+      },
+      {
+        "title": "Goal progress and upgrade intent tracking",
+        "description": "Goals now show progress toward conversion targets, and the Users report flags accounts showing upgrade intent so you can prioritize outreach. Default goals and funnels are seeded automatically for new projects.",
+        "size": "major"
+      },
+      {
+        "title": "Report diagnostics across Funnels, Users, and Web Vitals",
+        "description": "Funnels, Users, and Web Vitals reports now surface diagnostics explaining low-sample data, empty states, and anomalous results so you know whether to trust a number or wait for more data.",
+        "size": "minor"
+      },
+      {
+        "title": "Internal analytics hidden from your dashboard",
+        "description": "Traffic from SignalSplash's own dashboard and admin tools is now filtered out of your reports so it doesn't pollute your numbers.",
+        "size": "minor"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-28",
+    "entries": [
+      {
+        "title": "Tracking Audit: see which events to add next",
+        "description": "A new Audit page scans your data and surfaces high-impact tracking gaps — undetected identify() calls, silent high-traffic pages, common conversion events you haven't wired yet — each with a why-it-matters explanation and a code example to copy.",
+        "size": "major"
+      },
+      {
+        "title": "SEO reports now click through to per-page details",
+        "description": "Each row in the SEO table opens a full report for that page covering meta, social previews, structured data, page stats, and crawl/technical signals — with audit findings and best-practice confirmations inline.",
+        "size": "major"
+      },
+      {
+        "title": "Deeper SEO audit coverage",
+        "description": "We now check meta description quality, robots noindex, viewport, html lang, HTTPS canonical, self-referential canonical, twitter:card validity, thin content, excessive external links, and duplicate titles or descriptions across pages.",
+        "size": "major"
+      },
+      {
+        "title": "Funnels and Goals are now persisted to the database",
+        "description": "Define conversion goals and multi-step funnels under the new Goals nav section. Configurations persist across devices and sessions so your team sees the same definitions everywhere.",
+        "size": "major"
+      },
+      {
+        "title": "Idle-aware session heartbeats",
+        "description": "Client SDK 1.1.3 only fires heartbeats while a user is actively interacting, so abandoned tabs no longer inflate session durations into 900-minute outliers.",
+        "size": "minor"
+      },
+      {
+        "title": "Bot detection on sessions",
+        "description": "Sessions table now flags AI crawlers, search-engine bots, automation tools, and monitoring services with color-coded badges so you can filter real-user traffic from machine traffic.",
+        "size": "minor"
+      },
+      {
+        "title": "Finer timeframe controls and event filters",
+        "description": "Added 15m and 1h timeframes across the dashboard, and the events stream now supports filter dropdowns for hiding heartbeats and web-vitals noise.",
+        "size": "minor"
+      },
+      {
+        "title": "Smoother card load-in and tighter dashboard layout",
+        "description": "Overview cards animate in without flicker or layout shift, default heights are tuned, and the activity heatmap defaults to a 1-hour granularity.",
+        "size": "minor"
+      },
+      {
+        "title": "Polished sessions and events tables",
+        "description": "Anonymous users now show a copyable identifier, durations render in tabular monospace, track events appear in clickstream timelines, and table headers have a subtler darker background in both themes.",
+        "size": "minor"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-25",
+    "entries": [
+      {
+        "title": "Pro billing, server SDK, and API keys are live",
+        "description": "You can now upgrade to Pro, create API keys from Settings, and use the SignalSplash server SDK or direct read API to access your analytics data from your backend.",
+        "size": "major"
+      },
+      {
+        "title": "Search Queries now pulls from Google Search Console",
+        "description": "Connect Search Console to see query, impression, click, CTR, and ranking data across your connected projects in one place.",
+        "size": "major"
+      },
+      {
+        "title": "Vercel-managed domains can verify and attach automatically",
+        "description": "When a site uses Vercel DNS, SignalSplash can create the Google TXT record, verify Search Console ownership, and attach the property so it appears in Search Queries without a separate manual DNS step.",
+        "size": "major"
+      },
+      {
+        "title": "Sessions and Users reports are much more detailed",
+        "description": "The dashboard now includes richer clickstream timelines, resizable reports, and better user detail with identified accounts, devices, locations, and automation signals.",
+        "size": "major"
+      }
+    ]
+  },
+  {
+    "date": "2026-04-12",
+    "entries": [
+      {
+        "title": "SignalSplash is live",
+        "description": "Web analytics, user analytics, product events, and Core Web Vitals — all in one platform. We're live at signalsplash.com.",
+        "size": "major"
+      }
+    ]
+  }
+]

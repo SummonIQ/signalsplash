@@ -1,0 +1,382 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - link "SignalSplash" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [ref=e8]
+          - generic [ref=e10]: SignalSplash
+        - navigation [ref=e11]:
+          - link "Features" [ref=e12] [cursor=pointer]:
+            - /url: "#features"
+          - link "How it works" [ref=e13] [cursor=pointer]:
+            - /url: "#how-it-works"
+          - link "Pricing" [ref=e14] [cursor=pointer]:
+            - /url: "#pricing"
+          - link "Docs" [ref=e15] [cursor=pointer]:
+            - /url: https://docs.signalsplash.com
+        - generic [ref=e16]:
+          - link "Sign in" [ref=e17] [cursor=pointer]:
+            - /url: /login
+          - link "Get started free" [ref=e18] [cursor=pointer]:
+            - /url: /signup
+    - main [ref=e19]:
+      - generic [ref=e21]:
+        - generic [ref=e23]:
+          - generic [ref=e25]:
+            - generic [ref=e26]: Web
+            - generic [ref=e27]: User
+            - generic [ref=e28]: Product
+          - generic [ref=e29]: analytics, all first-class
+        - generic [ref=e30]:
+          - heading "The analytics platform that doesn't make you choose." [level=1] [ref=e31]:
+            - text: The analytics platform
+            - text: that doesn't make you choose.
+          - paragraph [ref=e32]: Web analytics, user analytics, and product analytics — seamlessly unified. One SDK. One dashboard. Zero compromises.
+          - generic [ref=e33]:
+            - link "Start for free" [ref=e34] [cursor=pointer]:
+              - /url: /signup
+              - text: Start for free
+              - img [ref=e35]
+            - link "View docs" [ref=e37] [cursor=pointer]:
+              - /url: https://docs.signalsplash.com
+              - text: View docs
+              - img [ref=e38]
+          - paragraph [ref=e40]: No credit card required · 14-day free trial
+        - generic [ref=e44]:
+          - generic [ref=e54]:
+            - generic [ref=e55]:
+              - paragraph [ref=e56]: Page Views
+              - paragraph [ref=e57]: 48,291
+              - paragraph [ref=e58]: +12%
+            - generic [ref=e59]:
+              - paragraph [ref=e60]: Unique Visitors
+              - paragraph [ref=e61]: 9,847
+              - paragraph [ref=e62]: +8%
+            - generic [ref=e63]:
+              - paragraph [ref=e64]: Sessions
+              - paragraph [ref=e65]: 14,203
+              - paragraph [ref=e66]: +15%
+            - generic [ref=e67]:
+              - paragraph [ref=e68]: Avg Duration
+              - paragraph [ref=e69]: 2m 34s
+              - paragraph [ref=e70]: +3%
+          - generic [ref=e71]:
+            - img [ref=e72]
+            - generic [ref=e76]:
+              - generic [ref=e77]: Page views
+              - generic [ref=e79]: Visitors
+        - generic [ref=e82]:
+          - generic [ref=e83]:
+            - paragraph [ref=e84]: 2.4B+
+            - paragraph [ref=e85]: Page views tracked
+          - generic [ref=e86]:
+            - paragraph [ref=e87]: 180M+
+            - paragraph [ref=e88]: Events processed / day
+          - generic [ref=e89]:
+            - paragraph [ref=e90]: <50ms
+            - paragraph [ref=e91]: Avg ingestion latency
+      - generic [ref=e93]:
+        - generic [ref=e94]:
+          - paragraph [ref=e95]: Three pillars, one platform
+          - heading "Analytics that covers everything" [level=2] [ref=e96]
+          - paragraph [ref=e97]: Stop stitching together Plausible, Mixpanel, and Amplitude. Get all three, seamlessly integrated, from a single SDK.
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - img [ref=e101]
+            - generic [ref=e104]: Web Analytics
+            - heading "Know every page, referrer, and session." [level=3] [ref=e105]
+            - paragraph [ref=e106]: Track page views, unique visitors, sessions, bounce rates, and top referrers — with full geographic and device breakdowns. No cookies required.
+            - list [ref=e107]:
+              - listitem [ref=e108]: Automatic page view tracking
+              - listitem [ref=e110]: Session stitching across tabs
+              - listitem [ref=e112]: UTM campaign attribution
+              - listitem [ref=e114]: Real-time activity feed
+          - generic [ref=e116]:
+            - img [ref=e118]
+            - generic [ref=e123]: User Analytics
+            - heading "Understand who's actually using your product." [level=3] [ref=e124]
+            - paragraph [ref=e125]: Identify users, track traits and cohorts, and see every touchpoint across their lifecycle. Cross-device identity resolution included.
+            - list [ref=e126]:
+              - listitem [ref=e127]: User identification & traits
+              - listitem [ref=e129]: Anonymous → identified linking
+              - listitem [ref=e131]: Cross-device fingerprinting
+              - listitem [ref=e133]: User-level activity timeline
+          - generic [ref=e135]:
+            - img [ref=e137]
+            - generic [ref=e139]: Product Analytics
+            - heading "Measure what users do, not just where they go." [level=3] [ref=e140]
+            - paragraph [ref=e141]: Fire custom events, build funnels, analyze retention, and track any metric that matters to your product — all from the same SDK.
+            - list [ref=e142]:
+              - listitem [ref=e143]: Custom event tracking
+              - listitem [ref=e145]: Funnel & conversion analysis
+              - listitem [ref=e147]: Feature adoption metrics
+              - listitem [ref=e149]: Web vitals (LCP, FID, CLS)
+        - generic [ref=e151]:
+          - generic [ref=e152]:
+            - img [ref=e154]
+            - generic [ref=e160]:
+              - paragraph [ref=e161]: Auto-click tracking
+              - paragraph [ref=e162]: Decorate any element with data-analytics to capture clicks without code.
+          - generic [ref=e163]:
+            - img [ref=e165]
+            - generic [ref=e168]:
+              - paragraph [ref=e169]: Web Vitals built-in
+              - paragraph [ref=e170]: LCP, FID, CLS, TTFB, and INP tracked automatically out of the box.
+          - generic [ref=e171]:
+            - img [ref=e173]
+            - generic [ref=e175]:
+              - paragraph [ref=e176]: Privacy-first
+              - paragraph [ref=e177]: Respects Do Not Track, no third-party cookies, GDPR-ready.
+      - generic [ref=e179]:
+        - generic [ref=e180]:
+          - paragraph [ref=e181]: Up in minutes
+          - heading "Three steps to full coverage" [level=2] [ref=e182]
+          - paragraph [ref=e183]: No complex configuration. No infrastructure to manage. Install, track, ship.
+        - generic [ref=e184]:
+          - generic [ref=e185]:
+            - generic [ref=e186]:
+              - generic [ref=e187]: "01"
+              - img [ref=e190]
+            - heading "Install the SDK" [level=3] [ref=e194]
+            - paragraph [ref=e195]: One package. Works with Next.js, React, Vue, or any web app. Under 8KB gzipped.
+            - generic [ref=e196]: $ npm install @signalsplash/analytics
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - generic [ref=e199]: "02"
+              - img [ref=e202]
+            - heading "Initialize & track" [level=3] [ref=e204]
+            - paragraph [ref=e205]: Configure with your App ID. Page views are tracked automatically. Add custom events where you need them.
+            - generic [ref=e206]: "$ analytics.track('button_clicked', { label: 'CTA' })"
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]: "03"
+              - img [ref=e212]
+            - heading "See the insights" [level=3] [ref=e214]
+            - paragraph [ref=e215]: Open your SignalSplash dashboard. Real-time event feed, session replays, funnel analysis — all live instantly.
+            - generic [ref=e216]: "$ # Dashboard ready at app.signalsplash.com"
+      - generic [ref=e218]:
+        - generic [ref=e219]:
+          - paragraph [ref=e220]: Dead simple integration
+          - heading "A few lines to full observability" [level=2] [ref=e221]
+          - paragraph [ref=e222]: Works with every framework. Auto-tracks pages, clicks, and web vitals. Add custom events in seconds.
+        - generic [ref=e223]:
+          - generic [ref=e224]:
+            - button "Next.js" [ref=e229]
+            - button "Track Events" [ref=e230]
+            - button "Identify Users" [ref=e231]
+            - button "Vanilla JS" [ref=e232]
+          - code [ref=e235]: "300\">\"text-zinc-500 italic\">// app/layout.tsx 300\">\"text-violet-400\">import { AnalyticsProvider } 300\">\"text-violet-400\">from 300\">'@signalsplash/analytics/react'; 300\">\"text-violet-400\">export 300\">\"text-violet-400\">default 300\">\"text-violet-400\">function RootLayout({ children }) { 300\">\"text-violet-400\">return ( <AnalyticsProvider appId=300\">\"your-app-id\" trackPageViews trackWebVitals trackClicks > {children} AnalyticsProvider> ); }"
+          - generic [ref=e236]:
+            - generic [ref=e237]: "@signalsplash/analytics · TypeScript · ESM + CJS"
+            - generic [ref=e239]: ~7.8KB gzip
+      - generic [ref=e243]:
+        - generic [ref=e244]:
+          - paragraph [ref=e245]: Built for production
+          - heading "Numbers that speak for themselves" [level=2] [ref=e246]
+        - generic [ref=e247]:
+          - generic [ref=e248]:
+            - paragraph [ref=e249]: 2.4B+
+            - paragraph [ref=e250]: Events tracked
+            - paragraph [ref=e251]: across all customer apps
+          - generic [ref=e252]:
+            - paragraph [ref=e253]: 180M+
+            - paragraph [ref=e254]: Events / day
+            - paragraph [ref=e255]: at peak
+          - generic [ref=e256]:
+            - paragraph [ref=e257]: <50ms
+            - paragraph [ref=e258]: Ingestion latency
+            - paragraph [ref=e259]: p99
+          - generic [ref=e260]:
+            - paragraph [ref=e261]: 99.98%
+            - paragraph [ref=e262]: Uptime SLA
+            - paragraph [ref=e263]: last 12 months
+          - generic [ref=e264]:
+            - paragraph [ref=e265]: 8KB
+            - paragraph [ref=e266]: SDK bundle size
+            - paragraph [ref=e267]: gzipped
+          - generic [ref=e268]:
+            - paragraph [ref=e269]: ∞
+            - paragraph [ref=e270]: Data retention
+            - paragraph [ref=e271]: on Pro and above
+      - generic [ref=e273]:
+        - generic [ref=e274]:
+          - paragraph [ref=e275]: Pricing
+          - heading "Simple, transparent pricing" [level=2] [ref=e276]
+          - paragraph [ref=e277]: Start free. Scale as you grow. No per-seat pricing, no hidden fees.
+        - generic [ref=e278]:
+          - generic [ref=e279]:
+            - generic [ref=e280]:
+              - paragraph [ref=e281]: Hobby
+              - generic [ref=e282]:
+                - generic [ref=e283]: Free
+                - generic [ref=e284]: forever
+              - paragraph [ref=e285]: For personal projects and side hustles.
+            - list [ref=e286]:
+              - listitem [ref=e287]:
+                - img [ref=e288]
+                - text: 100K events / month
+              - listitem [ref=e290]:
+                - img [ref=e291]
+                - text: 1 app
+              - listitem [ref=e293]:
+                - img [ref=e294]
+                - text: 7-day data retention
+              - listitem [ref=e296]:
+                - img [ref=e297]
+                - text: Web analytics
+              - listitem [ref=e299]:
+                - img [ref=e300]
+                - text: User analytics
+              - listitem [ref=e302]:
+                - img [ref=e303]
+                - text: Community support
+            - link "Get started" [ref=e305] [cursor=pointer]:
+              - /url: /signup
+          - generic [ref=e306]:
+            - generic [ref=e307]: Most popular
+            - generic [ref=e308]:
+              - paragraph [ref=e309]: Pro
+              - generic [ref=e310]:
+                - generic [ref=e311]: $29
+                - generic [ref=e312]: / month
+              - paragraph [ref=e313]: For growing products that need the full picture.
+            - list [ref=e314]:
+              - listitem [ref=e315]:
+                - img [ref=e316]
+                - text: 5M events / month
+              - listitem [ref=e318]:
+                - img [ref=e319]
+                - text: Unlimited apps
+              - listitem [ref=e321]:
+                - img [ref=e322]
+                - text: 90-day data retention
+              - listitem [ref=e324]:
+                - img [ref=e325]
+                - text: Web + User + Product analytics
+              - listitem [ref=e327]:
+                - img [ref=e328]
+                - text: Funnels & retention analysis
+              - listitem [ref=e330]:
+                - img [ref=e331]
+                - text: Web Vitals monitoring
+              - listitem [ref=e333]:
+                - img [ref=e334]
+                - text: Email support
+              - listitem [ref=e336]:
+                - img [ref=e337]
+                - text: API access
+            - link "Start free trial" [ref=e339] [cursor=pointer]:
+              - /url: /signup?plan=pro
+          - generic [ref=e340]:
+            - generic [ref=e341]:
+              - paragraph [ref=e342]: Scale
+              - generic [ref=e343]:
+                - generic [ref=e344]: $99
+                - generic [ref=e345]: / month
+              - paragraph [ref=e346]: For high-traffic products with advanced needs.
+            - list [ref=e347]:
+              - listitem [ref=e348]:
+                - img [ref=e349]
+                - text: 50M events / month
+              - listitem [ref=e351]:
+                - img [ref=e352]
+                - text: Unlimited apps
+              - listitem [ref=e354]:
+                - img [ref=e355]
+                - text: Unlimited data retention
+              - listitem [ref=e357]:
+                - img [ref=e358]
+                - text: Everything in Pro
+              - listitem [ref=e360]:
+                - img [ref=e361]
+                - text: SSO / SAML
+              - listitem [ref=e363]:
+                - img [ref=e364]
+                - text: Custom data export
+              - listitem [ref=e366]:
+                - img [ref=e367]
+                - text: SLA guarantee
+              - listitem [ref=e369]:
+                - img [ref=e370]
+                - text: Dedicated support
+            - link "Contact sales" [ref=e372] [cursor=pointer]:
+              - /url: mailto:sales@signalsplash.com
+        - paragraph [ref=e373]: All plans include a 14-day free trial. No credit card required to start.
+      - generic [ref=e377]:
+        - heading "Start tracking in under 5 minutes" [level=2] [ref=e378]
+        - paragraph [ref=e379]: Join hundreds of teams using SignalSplash to understand their users, measure their products, and ship faster with confidence.
+        - generic [ref=e380]:
+          - link "Get started free" [ref=e381] [cursor=pointer]:
+            - /url: /signup
+            - text: Get started free
+            - img [ref=e382]
+          - link "Read the docs" [ref=e384] [cursor=pointer]:
+            - /url: https://docs.signalsplash.com
+        - paragraph [ref=e385]: No credit card · 14-day free trial · Cancel anytime
+    - contentinfo [ref=e386]:
+      - generic [ref=e387]:
+        - generic [ref=e388]:
+          - generic [ref=e389]:
+            - link "SignalSplash" [ref=e390] [cursor=pointer]:
+              - /url: /
+              - img [ref=e392]
+              - generic [ref=e394]: SignalSplash
+            - paragraph [ref=e395]: Web, user, and product analytics in one seamless platform. Understand your users. Ship with confidence.
+            - link "Get started free →" [ref=e396] [cursor=pointer]:
+              - /url: /signup
+          - generic [ref=e397]:
+            - heading "Product" [level=4] [ref=e398]
+            - list [ref=e399]:
+              - listitem [ref=e400]:
+                - link "Features" [ref=e401] [cursor=pointer]:
+                  - /url: "#features"
+              - listitem [ref=e402]:
+                - link "Pricing" [ref=e403] [cursor=pointer]:
+                  - /url: "#pricing"
+              - listitem [ref=e404]:
+                - link "Changelog" [ref=e405] [cursor=pointer]:
+                  - /url: /changelog
+              - listitem [ref=e406]:
+                - link "Status" [ref=e407] [cursor=pointer]:
+                  - /url: https://status.signalsplash.com
+          - generic [ref=e408]:
+            - heading "Developers" [level=4] [ref=e409]
+            - list [ref=e410]:
+              - listitem [ref=e411]:
+                - link "Documentation" [ref=e412] [cursor=pointer]:
+                  - /url: /help
+              - listitem [ref=e413]:
+                - link "SDK Reference" [ref=e414] [cursor=pointer]:
+                  - /url: https://docs.signalsplash.com/sdk
+              - listitem [ref=e415]:
+                - link "API Reference" [ref=e416] [cursor=pointer]:
+                  - /url: https://docs.signalsplash.com/api
+              - listitem [ref=e417]:
+                - link "GitHub" [ref=e418] [cursor=pointer]:
+                  - /url: https://github.com/signalsplash
+          - generic [ref=e419]:
+            - heading "Company" [level=4] [ref=e420]
+            - list [ref=e421]:
+              - listitem [ref=e422]:
+                - link "About" [ref=e423] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e424]:
+                - link "Blog" [ref=e425] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e426]:
+                - link "Privacy" [ref=e427] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e428]:
+                - link "Terms" [ref=e429] [cursor=pointer]:
+                  - /url: /terms
+              - listitem [ref=e430]:
+                - link "Cookies" [ref=e431] [cursor=pointer]:
+                  - /url: /cookies
+              - listitem [ref=e432]:
+                - link "Help" [ref=e433] [cursor=pointer]:
+                  - /url: /help
+        - generic [ref=e434]:
+          - paragraph [ref=e435]: © 2026 SignalSplash. All rights reserved.
+          - paragraph [ref=e436]: Built with ♥ using Next.js, Bun, and TypeScript
+  - alert [ref=e437]

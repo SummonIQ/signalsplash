@@ -1,0 +1,63 @@
+Create a complete production-ready brand asset package from this logo.
+
+Use the provided logo as the source of truth. If the logo is not clean enough, first redraw it into a crisp vector while preserving the core brand identity.
+
+Requirements:
+1. Produce clean SVG source assets first, then PNG exports.
+2. Keep the standard bolt color direction as:
+   - left side = amber / yellow
+   - right side = light blue
+3. Build a full logo system including:
+   - horizontal logo on transparent background
+   - horizontal logo on dark background
+   - horizontal logo with white text on transparent background
+   - horizontal logo with black text on transparent background
+   - mono light and mono dark horizontal versions
+   - grayscale horizontal versions
+   - stacked logo with icon on top and text below
+   - stacked logo with white text
+   - stacked logo on dark background
+   - overlay stacked versions where the wordmark crosses the middle/lower-middle of the icon
+4. Build centered icon-only assets including:
+   - app tile SVG/PNG
+   - favicon tile SVG/PNG
+   - grayscale icon tiles
+5. Export common app/web icon sizes:
+   - favicon.ico
+   - 16x16, 32x32, 48x48 PNG icons
+   - 128x128, 256x256, 512x512 PNG icons
+   - apple-touch-icon 180x180
+   - apple-touch-icon 152x152
+   - apple-touch-icon 167x167
+   - android-chrome 192x192
+   - android-chrome 512x512
+   - mstile 150x150
+6. Create social/meta graphics:
+   - Open Graph image 1200x630
+   - Twitter card image 1200x600
+   - LinkedIn preview 1200x627
+   - square social preview 1200x1200
+7. Create meta/config files:
+   - site.webmanifest
+   - browserconfig.xml
+   - HTML meta tags snippet
+   - Next.js metadata snippet
+8. Package everything in a clean folder structure:
+   - logos/
+   - icons/
+   - social/
+   - meta/
+9. Include a README with clear instructions for:
+   - where to place files in a Next.js public/ directory
+   - which files are the recommended primary assets
+   - how to wire up OG/Twitter metadata in Next.js
+10. Make sure:
+   - text is properly centered relative to the icon
+   - stacked compositions are truly centered horizontally and vertically
+   - icon-only square assets are centered using the actual visible art bounds, not guessed transforms
+   - letters with counters such as a, g, p, o retain their holes correctly in SVG
+11. Do not leave misleading terms like “swapped” or “fixed” in final filenames unless they are truly necessary for long-term maintenance.
+
+Output:
+- a complete final zip
+- plus a short summary of the recommended default files

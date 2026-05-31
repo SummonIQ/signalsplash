@@ -1,0 +1,5 @@
+[     545ms] [ERROR] Access to fetch at 'http://localhost:20010/api/auth/get-session' from origin 'https://signalsplash.com' has been blocked by CORS policy: Permission was denied for this request to access the `loopback` address space. @ https://signalsplash.com/:0
+[     546ms] [ERROR] Failed to load resource: net::ERR_FAILED @ http://localhost:20010/api/auth/get-session:0
+[     794ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://signalsplash.com/favicon.ico:0
+[   42612ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://signalsplash.com/about?_rsc=1r34m:0
+[   42616ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://signalsplash.com/blog?_rsc=1r34m:0

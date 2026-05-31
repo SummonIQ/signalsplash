@@ -1,0 +1,169 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// better-auth required models
+
+model User {
+  id                       String    @id
+  name                     String
+  email                    String    @unique
+  emailVerified            Boolean
+  image                    String?
+  createdAt                DateTime
+  updatedAt                DateTime
+  firstName                String
+  lastName                 String
+  plan                     String    @default("hobby")
+  stripeCustomerId         String?   @unique
+  stripeSubscriptionId     String?   @unique
+  stripePriceId            String?
+  stripeSubscriptionStatus String?
+  billingPeriodEndsAt      DateTime?
+  sessions                 Session[]
+  accounts                 Account[]
+  passkeys                 Passkey[]
+  gscTokens                GoogleSearchConsoleToken[]
+  apiKeys                  ApiKey[]
+
+  @@map("user")
+}
+
+model ApiKey {
+  id         String    @id @default(cuid())
+  userId     String
+  user       User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name       String
+  tokenHash  String    @unique
+  tokenPrefix String
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+  lastUsedAt DateTime?
+  revokedAt  DateTime?
+
+  @@index([userId, revokedAt])
+  @@map("api_key")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime
+  updatedAt DateTime
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime
+  updatedAt             DateTime
+
+  @@map("account")
+}
+
+model Verification {
+  id         String    @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime?
+  updatedAt  DateTime?
+
+  @@map("verification")
+}
+
+model Passkey {
+  id                   String    @id
+  name                 String?
+  publicKey            String
+  userId               String
+  user                 User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  webauthnUserID       String
+  counter              BigInt
+  deviceType           String
+  backedUp             Boolean
+  transports           String?
+  createdAt            DateTime?
+  aaguid               String?
+
+  @@map("passkey")
+}
+
+model GoogleSearchConsoleToken {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken  String
+  refreshToken String
+  expiresAt    DateTime
+  scope        String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@unique([userId])
+  @@map("google_search_console_token")
+}
+
+model GithubIntegration {
+  id                  String    @id @default(cuid())
+  userId              String
+  appId               String
+  repoOwner           String?
+  repoName            String?
+  defaultBranch       String?
+  accessToken         String
+  githubLogin         String?
+  lastScannedAt       DateTime?
+  detectedTrackEvents Json      @default("[]")
+  detectedHasIdentify Boolean   @default(false)
+  createdAt           DateTime  @default(now())
+  updatedAt           DateTime  @updatedAt
+
+  @@unique([userId, appId])
+  @@index([userId])
+  @@index([appId])
+  @@map("github_integrations")
+}
+
+// Existing analytics tables — managed outside Prisma, listed here to prevent accidental drops
+model AnalyticsEvent {
+  id String @id
+
+  @@ignore
+  @@map("analytics_events")
+}
+
+model AnalyticsSession {
+  id String @id
+
+  @@ignore
+  @@map("analytics_sessions")
+}
+
+model AnalyticsUser {
+  id String @id
+
+  @@ignore
+  @@map("analytics_users")
+}

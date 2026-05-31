@@ -1,0 +1,23 @@
+{
+  "name": "signalsplash",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "bun run scripts/dev.ts",
+    "build": "turbo run build --filter=@signalsplash/web...",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "publish:analytics": "cd packages/analytics && npm publish"
+  },
+  "devDependencies": {
+    "turbo": "^2.8.16"
+  },
+  "packageManager": "bun@1.2.21",
+  "dependencies": {
+    "@number-flow/react": "^0.6.0"
+  }
+}

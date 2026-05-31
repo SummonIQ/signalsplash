@@ -1,0 +1,15 @@
+export const DASHBOARD_SECTION_SEGMENTS = new Set([
+  'audit',
+  'billing',
+  'events',
+  'funnels',
+  'goals',
+  'overview',
+  'searches',
+  'seo',
+  'sessions',
+  'sources',
+  'settings',
+  'users',
+  'web-vitals',
+]);

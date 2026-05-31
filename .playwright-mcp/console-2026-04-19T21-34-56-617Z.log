@@ -1,0 +1,197 @@
+[     430ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[     457ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[     508ms] [LOG] [HMR] connected @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[     516ms] [LOG] [SignalSplash Analytics] New session started 5554e692-00c8-4f08-b259-79c06ae7a010 @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[     516ms] [LOG] [SignalSplash Analytics] Analytics initialized @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[    3546ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[  195494ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[  195910ms] [LOG] [Fast Refresh] done in 490ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 1302214ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1303216ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1304219ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1305224ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1306230ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1311237ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1316247ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1321269ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1326301ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1331386ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1336503ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 1341638ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=JZfjEfJhSnfzngbco8l3K' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 4638642ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 4638684ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 4638737ms] [LOG] [HMR] connected @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 4638746ms] [LOG] [SignalSplash Analytics] New session started 583be554-4783-4808-b083-bbb99b8080ba @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 4638746ms] [LOG] [SignalSplash Analytics] Analytics initialized @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 4641772ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 5284788ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5285927ms] [LOG] [Fast Refresh] done in 1243ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5318043ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5318367ms] [LOG] [Fast Refresh] done in 425ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5822264ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5822402ms] [LOG] [Fast Refresh] done in 238ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5959700ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5959852ms] Error: No link element found for chunk /_next/static/chunks/app_globals_71f961d1.css
+    at http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1801:28
+    at new Promise (<anonymous>)
+    at Object.reloadChunk (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1793:20)
+    at applyChunkListUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1174:46)
+    at applyUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1148:13)
+    at handleApply (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1368:17)
+    at triggerUpdate (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:452:9)
+    at applyAggregatedUpdates (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:98:9)
+    at http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:32:21
+    at processTurbopackMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10942:13)
+    at processMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:11576:17)
+    at WebSocket.handleMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10906:52)
+[ 5959984ms] [LOG] [Fast Refresh] done in 333ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 5962882ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6034564ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6034573ms] [LOG] [Fast Refresh] done in 111ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6422737ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6422773ms] [LOG] [Fast Refresh] done in 137ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6430105ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6431467ms] [LOG] [Fast Refresh] done in 1463ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6434649ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6434667ms] [LOG] [Fast Refresh] done in 120ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6447015ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6447077ms] [LOG] [Fast Refresh] done in 164ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6457664ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=aqQ3WviNQ5mDhuDV0gVP-' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 6459815ms] [LOG] [HMR] connected @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6460659ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6460757ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6460782ms] [LOG] [HMR] connected @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6460838ms] [LOG] [SignalSplash Analytics] New session started cbe9edc0-5ece-41ec-a012-e1fbd5ec4865 @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6460838ms] [LOG] [SignalSplash Analytics] Analytics initialized @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6460906ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6461048ms] [LOG] [Fast Refresh] done in 242ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6464547ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6473554ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6546604ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=HXetYVjdgSJhbl6MwpskF' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 6547606ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=HXetYVjdgSJhbl6MwpskF' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 6548638ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=HXetYVjdgSJhbl6MwpskF' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 6549643ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=HXetYVjdgSJhbl6MwpskF' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 6550652ms] [ERROR] WebSocket connection to 'ws://localhost:10070/_next/webpack-hmr?id=HXetYVjdgSJhbl6MwpskF' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10870
+[ 6555664ms] [LOG] [HMR] connected @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6558667ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6559105ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6559196ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6559214ms] [LOG] [HMR] connected @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6559248ms] [LOG] [SignalSplash Analytics] Session restored cbe9edc0-5ece-41ec-a012-e1fbd5ec4865 @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6559248ms] [LOG] [SignalSplash Analytics] Analytics initialized @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6559326ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6560295ms] [LOG] [Fast Refresh] done in 1070ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6561070ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6561299ms] [LOG] [Fast Refresh] done in 331ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6563931ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6570835ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6626686ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6626714ms] [LOG] [Fast Refresh] done in 94ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6789757ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6789911ms] [LOG] [Fast Refresh] done in 236ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6863686ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6863716ms] [LOG] [Fast Refresh] done in 94ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6877393ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6878018ms] Error: No link element found for chunk /_next/static/chunks/app_globals_71f961d1.css
+    at http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1801:28
+    at new Promise (<anonymous>)
+    at Object.reloadChunk (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1793:20)
+    at applyChunkListUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1174:46)
+    at applyUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1148:13)
+    at handleApply (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1368:17)
+    at triggerUpdate (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:452:9)
+    at applyAggregatedUpdates (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:98:9)
+    at http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:32:21
+    at processTurbopackMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10942:13)
+    at processMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:11576:17)
+    at WebSocket.handleMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10906:52)
+[ 6878124ms] [LOG] [Fast Refresh] done in 692ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6878146ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6878224ms] [LOG] [Fast Refresh] done in 7ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6881193ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 6896559ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 6896644ms] [LOG] [Fast Refresh] done in 186ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7240721ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7240829ms] [LOG] [Fast Refresh] done in 211ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7401044ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7401469ms] [LOG] [Fast Refresh] done in 514ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7401693ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7402244ms] [LOG] [Fast Refresh] done in 652ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7413422ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7413531ms] [LOG] [Fast Refresh] done in 211ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7635632ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7635708ms] [LOG] [Fast Refresh] done in 176ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7636629ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7636701ms] [LOG] [Fast Refresh] done in 174ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7831046ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7831561ms] [LOG] [Fast Refresh] done in 602ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7831716ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7831733ms] [LOG] [Fast Refresh] done in 118ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7847208ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7847678ms] [LOG] [Fast Refresh] done in 552ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7858406ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7858493ms] [LOG] [Fast Refresh] done in 160ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7869383ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 7869553ms] [LOG] [Fast Refresh] done in 253ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8333336ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8333385ms] [LOG] [Fast Refresh] done in 150ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8354937ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8357317ms] [LOG] [Fast Refresh] done in 2481ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8357886ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8358243ms] [LOG] [Fast Refresh] done in 458ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8452331ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8452418ms] [LOG] [Fast Refresh] done in 163ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8452633ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8452965ms] [LOG] [Fast Refresh] done in 434ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8462690ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8462747ms] [LOG] [Fast Refresh] done in 158ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8692868ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8692941ms] [LOG] [Fast Refresh] done in 178ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8701965ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8703901ms] [LOG] [Fast Refresh] done in 2038ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8901945ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 8902070ms] [LOG] [Fast Refresh] done in 227ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9218777ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9219410ms] [LOG] [Fast Refresh] done in 737ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9233820ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9234011ms] [LOG] [Fast Refresh] done in 294ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9238331ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9238460ms] [LOG] [Fast Refresh] done in 232ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9257556ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9257725ms] [LOG] [Fast Refresh] done in 280ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9266700ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9269032ms] Error: No link element found for chunk /_next/static/chunks/app_globals_71f961d1.css
+    at http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1801:28
+    at new Promise (<anonymous>)
+    at Object.reloadChunk (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1793:20)
+    at applyChunkListUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1174:46)
+    at applyUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1148:13)
+    at handleApply (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1368:17)
+    at triggerUpdate (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:452:9)
+    at applyAggregatedUpdates (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:98:9)
+    at http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:32:21
+    at processTurbopackMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10942:13)
+    at processMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:11576:17)
+    at WebSocket.handleMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10906:52)
+[ 9269007ms] [LOG] [Fast Refresh] done in 2371ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9272128ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 9293554ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9299682ms] Error: No link element found for chunk /_next/static/chunks/app_globals_71f961d1.css
+    at http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1801:28
+    at new Promise (<anonymous>)
+    at Object.reloadChunk (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1793:20)
+    at applyChunkListUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1174:46)
+    at applyUpdate (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1148:13)
+    at handleApply (http://localhost:10070/_next/static/chunks/turbopack-_23a915ee._.js:1368:17)
+    at triggerUpdate (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:452:9)
+    at applyAggregatedUpdates (http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:98:9)
+    at http://localhost:10070/_next/static/chunks/%5Bturbopack%5D_browser_dev_hmr-client_hmr-client_ts_c8c997ce._.js:32:21
+    at processTurbopackMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10942:13)
+    at processMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:11576:17)
+    at WebSocket.handleMessage (http://localhost:10070/_next/static/chunks/node_modules_next_dist_client_17643121._.js:10906:52)
+[ 9299692ms] [LOG] [Fast Refresh] done in 6164ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9302871ms] [WARNING] The resource http://localhost:10070/_next/static/chunks/app_globals_71f961d1.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:10070/sign-in?callbackUrl=%2Fdashboard%2Fsearch:0
+[ 9307132ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9307248ms] [LOG] [Fast Refresh] done in 217ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9354469ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297
+[ 9354528ms] [LOG] [Fast Refresh] done in 161ms @ http://localhost:10070/_next/static/chunks/node_modules_next_dist_f3530cac._.js:2297

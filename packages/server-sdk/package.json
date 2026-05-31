@@ -1,0 +1,39 @@
+{
+  "name": "@summoniq/signalsplash-server-sdk",
+  "version": "0.1.0",
+  "description": "Server SDK for SignalSplash Pro API access",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "bunx tsup",
+    "dev": "bunx tsup --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "keywords": [
+    "signalsplash",
+    "analytics",
+    "server-sdk",
+    "api",
+    "summoniq"
+  ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
